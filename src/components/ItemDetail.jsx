@@ -14,21 +14,21 @@ export default function ItemDetail({ item, onClear }) {
     <section aria-label="Item details">
       <h2>Item Details</h2>
       <p>
-        <strong>Name:</strong> {title}
+        <span>Name:</span> <span>{title}</span>
       </p>
       {item.price !== undefined && (
         <p>
-          <strong>Price:</strong> ${item.price}
+          <span>Cost:</span> <span>${item.price}</span>
         </p>
       )}
       {item.description && (
         <p>
-          <strong>Description:</strong> {item.description}
+          <span>Description:</span> <span>{item.description}</span>
         </p>
       )}
       {item.id !== undefined && (
         <p>
-          <strong>ID:</strong> {item.id}
+          <span>ID:</span> <span>{item.id}</span>
         </p>
       )}
       {onClear && (
