@@ -46,7 +46,6 @@ export default function App() {
       }
       const created = await res.json();
       setItems((prev) => [...prev, created?.id ? created : { ...newItem, ...created }]);
-      await fetchItems();
     } finally {
       setIsSubmitting(false);
     }
