@@ -16,6 +16,11 @@ export default function ItemDetail({ item, onClear }) {
       <p>
         <strong>Name:</strong> {title}
       </p>
+      {item.price !== undefined && (
+        <p>
+          <strong>Price:</strong> ${item.price}
+        </p>
+      )}
       {item.description && (
         <p>
           <strong>Description:</strong> {item.description}
